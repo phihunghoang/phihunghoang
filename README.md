@@ -3,7 +3,7 @@
 <p align="center"><i>"The biggest risk is not taking any risk."</i></p>
 
 <p align="center">
-  <a href="https://hgnphh.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://phihunghoang.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:hoangphihung.user@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -34,8 +34,8 @@
 
 | Project | What I did |
 |---|---|
-| **[ERP for an F&B chain](https://github.com/hgnphh/highlands-erp-project)**<br><sub>Flectra ERP · 2026</sub> | Modeled supply-chain workflows for 1 central warehouse and 4 outlets in BPMN, configured BOMs, reordering rules and stock transfers, and designed UAT scenarios |
+| **[ERP for an F&B chain](https://github.com/phihunghoang/highlands-erp-project)**<br><sub>Flectra ERP · 2026</sub> | Modeled supply-chain workflows for 1 central warehouse and 4 outlets in BPMN, configured BOMs, reordering rules and stock transfers, and designed UAT scenarios |
 | **ERP for tech & mobile retail**<br><sub>Odoo 18 · 2025</sub> | AS-IS / TO-BE analysis, gap analysis for IMEI and serial-number tracking, configured the Sales, POS, Inventory and Purchase modules |
-| **[Sports venue booking app](https://github.com/hgnphh/sportbookingapp)**<br><sub>Mobile · 2025</sub> | Requirements, ERD, Figma prototype of the booking flow, and edge-case testing for booking conflicts |
+| **[Sports venue booking app](https://github.com/phihunghoang/sportbookingapp)**<br><sub>Mobile · 2025</sub> | Requirements, ERD, Figma prototype of the booking flow, and edge-case testing for booking conflicts |
 
-<p align="center"><sub>More on my <a href="https://hgnphh.github.io/portfolio/">portfolio</a> ✨</sub></p>
+<p align="center"><sub>More on my <a href="https://phihunghoang.github.io/portfolio/">portfolio</a> ✨</sub></p>
